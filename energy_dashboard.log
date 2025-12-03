@@ -1,0 +1,57 @@
+2025-12-03 18:41:12,006 - INFO - ======================================================================
+2025-12-03 18:41:12,007 - INFO - STARTING ENERGY DASHBOARD PIPELINE
+2025-12-03 18:41:12,007 - INFO - ======================================================================
+2025-12-03 18:41:12,007 - INFO - 
+[TASK 1] Data Ingestion and Validation
+2025-12-03 18:41:12,008 - INFO - ----------------------------------------------------------------------
+2025-12-03 18:41:12,008 - INFO - Found 3 CSV files to process
+2025-12-03 18:41:12,009 - INFO - Processing: building_admin.csv
+2025-12-03 18:41:12,045 - INFO - Successfully loaded 28 records from building_admin.csv
+2025-12-03 18:41:12,046 - INFO - Processing: building_library.csv
+2025-12-03 18:41:12,051 - INFO - Successfully loaded 28 records from building_library.csv
+2025-12-03 18:41:12,052 - INFO - Processing: building_science.csv
+2025-12-03 18:41:12,057 - INFO - Successfully loaded 28 records from building_science.csv
+2025-12-03 18:41:12,060 - INFO - Combined dataframe created with 84 total records
+2025-12-03 18:41:12,061 - INFO - 
+[TASK 2] Core Aggregation Logic
+2025-12-03 18:41:12,061 - INFO - ----------------------------------------------------------------------
+2025-12-03 18:41:12,070 - INFO - Calculated daily totals for 7 days
+2025-12-03 18:41:12,075 - INFO - Calculated weekly aggregates for 2 weeks
+2025-12-03 18:41:12,081 - INFO - Building-wise summary created for 3 buildings
+2025-12-03 18:41:12,082 - INFO - 
+Daily Totals Sample:
+2025-12-03 18:41:12,082 - INFO -          date  daily_kwh
+0  2024-11-01     2872.5
+1  2024-11-02     2943.8
+2  2024-11-03     2876.2
+3  2024-11-04     2969.8
+4  2024-11-05     3050.5
+2025-12-03 18:41:12,091 - INFO - 
+Building Summary:
+2025-12-03 18:41:12,091 - INFO -   building  mean_consumption  min_consumption  max_consumption  total_consumption  reading_count
+0    admin        234.935714            145.2            345.2             6578.2             28
+1  library        151.032143             92.5            228.5             4228.9             28
+2  science        361.114286            245.2            505.2            10111.2             28
+2025-12-03 18:41:12,103 - INFO - 
+[TASK 3] Object-Oriented Modeling
+2025-12-03 18:41:12,103 - INFO - ----------------------------------------------------------------------
+2025-12-03 18:41:12,106 - INFO - BuildingManager populated with 3 buildings
+2025-12-03 18:41:12,108 - INFO - 
+[TASK 4] Visual Output with Matplotlib
+2025-12-03 18:41:12,108 - INFO - ----------------------------------------------------------------------
+2025-12-03 18:41:13,789 - INFO - Dashboard saved to output/dashboard.png
+2025-12-03 18:41:13,836 - INFO - 
+[TASK 5] Persistence and Executive Summary
+2025-12-03 18:41:13,836 - INFO - ----------------------------------------------------------------------
+2025-12-03 18:41:13,846 - INFO - Cleaned data exported to output/cleaned_energy_data.csv
+2025-12-03 18:41:13,854 - INFO - Building summary exported to output/building_summary.csv
+2025-12-03 18:41:13,869 - INFO - Executive summary saved to output/summary.txt
+2025-12-03 18:41:13,873 - INFO - 
+======================================================================
+2025-12-03 18:41:13,874 - INFO - ENERGY DASHBOARD PIPELINE COMPLETED SUCCESSFULLY
+2025-12-03 18:41:13,875 - INFO - ======================================================================
+2025-12-03 18:41:13,876 - INFO - Output files generated:
+2025-12-03 18:41:13,884 - INFO -   - output/dashboard.png (visualization)
+2025-12-03 18:41:13,885 - INFO -   - output/cleaned_energy_data.csv (processed data)
+2025-12-03 18:41:13,886 - INFO -   - output/building_summary.csv (summary statistics)
+2025-12-03 18:41:13,887 - INFO -   - output/summary.txt (executive report)
