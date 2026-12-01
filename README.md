@@ -294,3 +294,5 @@ def _plot_custom_chart(self, ax):
 
 ### Author
 Sameer Mishra
+Manik Chauhan
+Lakshay Gupta 
