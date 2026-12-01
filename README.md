@@ -293,6 +293,6 @@ def _plot_custom_chart(self, ax):
 **Pipeline Version**: 1.0
 
 ### Author
-Sameer Mishra
-Manik Chauhan
-Lakshay Gupta 
+- Sameer Mishra
+- Manik Chauhan
+- Lakshay Gupta 
